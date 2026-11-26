@@ -126,6 +126,11 @@ The [best time to visit guide](/best-time-to-visit/) breaks this down by month, 
 
 ## Nearby places to add after sunrise
 
+The garden needs a separate trip in town after sunrise:
+
+- [Lloyd Botanic Garden](/lloyd-botanic-garden/)
+
+
 Once the sun is up, most people return towards Darjeeling and stop on the way. Tourism sources list two natural candidates:
 
 - **Batasia Loop** — the spiral railway and war memorial between Ghoom and Darjeeling. See the [Tiger Hill to Batasia Loop route](/tiger-hill-to-batasia-loop/).

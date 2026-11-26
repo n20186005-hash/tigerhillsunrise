@@ -100,7 +100,7 @@ const graph: Record<string, unknown>[] = [
     inLanguage: HTML_LANG[lang],
     dateModified: d.updated,
     isPartOf: { '@id': `${SITE}/#website` },
-    about: { '@id': `${SITE}/#attraction` },
+    ...(!['lloyd-botanic-garden'].includes(d.slug) ? { about: { '@id': `${SITE}/#attraction` } } : {}),
     publisher: { '@id': `${SITE}/#publisher` },
     primaryImageOfPage: { '@type': 'ImageObject', url: `${SITE}${heroPhoto.src}` }
   }
@@ -126,7 +126,7 @@ if (!isHome) {
     mainEntityOfPage: { '@id': `${SITE}${pathFor(lang, d.slug)}#webpage` },
     author: { '@id': `${SITE}/#publisher` },
     publisher: { '@id': `${SITE}/#publisher` },
-    about: { '@id': `${SITE}/#attraction` },
+    ...(!['lloyd-botanic-garden'].includes(d.slug) ? { about: { '@id': `${SITE}/#attraction` } } : {}),
     isPartOf: { '@id': `${SITE}/#website` },
     image: `${SITE}${heroPhoto.src}`
   });
@@ -249,8 +249,8 @@ const nav = navItems(lang);
             </div>
           )}
           <div class="meta-card">
-            <p><strong>{t.updatedLabel}:</strong> <time datetime={d.updated}>{d.updated}</time></p>
-            <p><strong>{t.checkedLabel}:</strong> <time datetime={d.checked}>{d.checked}</time></p>
+            <p><strong>{t.updatedLabel}:</strong> <time dir="ltr" datetime={d.updated}>{d.updated}</time></p>
+            <p><strong>{t.checkedLabel}:</strong> <time dir="ltr" datetime={d.checked}>{d.checked}</time></p>
             <p class="copyright">{t.nonOfficial}</p>
           </div>
         </aside>
@@ -354,7 +354,7 @@ const nav = navItems(lang);
           <p class="eyebrow">{t.nav.sources}</p>
           <h2 class="section-title">{t.sourcesTitle}</h2>
           <p class="copy">{t.sourcesIntro}</p>
-          <p class="sources-meta">{t.sourcesMeta}</p>
+          <p class="sources-meta">{d.checked === '2026-10-26' ? t.sourcesMeta : <>{t.checkedLabel}: <bdi dir="ltr">{d.checked}</bdi></>}</p>
         </div>
         <ul>
           {d.sources.map((s: { label: string; url: string; note: string }) => (
