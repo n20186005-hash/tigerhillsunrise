@@ -117,4 +117,4 @@ If you have a full day after your arrival, the kindest shape is a quiet first ev
 
 ## How to read this page
 
-This is an independent, non-official, non-profit guide. It is not the railway, the district administration or any transport operator, and it arranges nothing. We quote no journey times or fares, because they depend on conditions and we have not verified current figures. The firm points are the shape of the plan, and the fact that the toy train serves the ridge — Ghoom — and not the Tiger Hill viewpoint.
+This is an independent, non-official guide. It is not the railway, the district administration or any transport operator, and it arranges nothing. We quote no journey times or fares, because they depend on conditions and we have not verified current figures. The firm points are the shape of the plan, and the fact that the toy train serves the ridge — Ghoom — and not the Tiger Hill viewpoint.

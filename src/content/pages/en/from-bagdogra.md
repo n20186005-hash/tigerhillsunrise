@@ -108,4 +108,4 @@ Even a perfectly planned arrival does not guarantee a view. Cloud, fog and haze 
 
 ## How to read this page
 
-This is an independent, non-official, non-profit guide. It is not the airport authority, the district administration or any transport operator, and it arranges nothing. We do not quote journey times or fares, because they depend on conditions and we have not verified current figures. The one firm point is the shape of the plan: arrival and sunrise are two journeys, and they should be built as two.
+This is an independent, non-official guide. It is not the airport authority, the district administration or any transport operator, and it arranges nothing. We do not quote journey times or fares, because they depend on conditions and we have not verified current figures. The one firm point is the shape of the plan: arrival and sunrise are two journeys, and they should be built as two.

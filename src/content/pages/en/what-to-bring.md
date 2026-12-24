@@ -124,4 +124,4 @@ Warm layers; wind-resistant outer; hat and gloves; torch; water; snack; grip sho
 
 ## How to read this page
 
-This is an independent, non-official, non-profit guide. It is not the district administration or the viewpoint operator, and it has no facilities to recommend. This is general packing advice for a cold, dark, outdoor morning at altitude, and not medical advice. Adjust it for your own health, your group and the season, and let the day itself set your expectations.
+This is an independent, non-official guide. It is not the district administration or the viewpoint operator, and it has no facilities to recommend. This is general packing advice for a cold, dark, outdoor morning at altitude, and not medical advice. Adjust it for your own health, your group and the season, and let the day itself set your expectations.

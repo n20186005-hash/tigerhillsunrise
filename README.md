@@ -1,6 +1,6 @@
 # Tiger Hill Sunrise Guide / टाइगर हिल सूर्योदय मार्गदर्शिका
 
-Independent, nonofficial, nonprofit educational travel information for the Tiger Hill Observatory sunrise viewpoint in Darjeeling. English-first Astro/Tailwind/TypeScript site: forty English guides under five hubs (sunrise and viewing; getting there and tickets; nearby places and culture; itineraries, food and stay; practical questions) plus a shared home page, each mirrored 1:1 in Nepali, Bengali and Urdu with a complete hreflang cluster. No booking, weather, or operator service.
+Independent, nonofficial, educational travel information for the Tiger Hill Observatory sunrise viewpoint in Darjeeling. English-first Astro/Tailwind/TypeScript site: forty English guides under five hubs (sunrise and viewing; getting there and tickets; nearby places and culture; itineraries, food and stay; practical questions) plus a shared home page, each mirrored 1:1 in Nepali, Bengali and Urdu with a complete hreflang cluster. No booking, weather, or operator service.
 
 Use Node 24.21.0 and pnpm 10.34.5 as pinned.
 

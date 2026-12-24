@@ -114,4 +114,4 @@ If step-free, easy-going viewpoints matter more than the specific Tiger Hill mor
 
 ## How to read this page
 
-This is an independent, non-official, non-profit guide. It is not the district administration, the forest department or the operator, and it manages no facilities. Because we could not verify a current accessible facilities list, we have given you the questions to ask rather than a list of features. Confirm access for your own date and your own group with the people who will actually take you there.
+This is an independent, non-official guide. It is not the district administration, the forest department or the operator, and it manages no facilities. Because we could not verify a current accessible facilities list, we have given you the questions to ask rather than a list of features. Confirm access for your own date and your own group with the people who will actually take you there.

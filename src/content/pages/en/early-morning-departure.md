@@ -115,4 +115,4 @@ You have already arranged the trip, so go. Even without a clear range, the dawn 
 
 ## How to read this page
 
-This is an independent, non-official, non-profit guide. It is not the district administration or the viewpoint operator, and it publishes no departure schedule. The method here is a way to plan a timing you cannot get from any single posted hour, because sunrise itself moves. Confirm the sunrise time for your own date and set your departure from it.
+This is an independent, non-official guide. It is not the district administration or the viewpoint operator, and it publishes no departure schedule. The method here is a way to plan a timing you cannot get from any single posted hour, because sunrise itself moves. Confirm the sunrise time for your own date and set your departure from it.

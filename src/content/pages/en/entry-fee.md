@@ -115,4 +115,4 @@ If a charge is described as official but no ticket is offered, you are entitled 
 
 ## How to read this page
 
-This is an independent, non-official, non-profit guide. It is not the district administration, the forest department, the municipality or the viewpoint operator, and it does not collect any fee. Because we could not verify a current official tariff, we have deliberately left the numbers out and given you the questions instead. Confirm the current charges for your own date with the people on the ground.
+This is an independent, non-official guide. It is not the district administration, the forest department, the municipality or the viewpoint operator, and it does not collect any fee. Because we could not verify a current official tariff, we have deliberately left the numbers out and given you the questions instead. Confirm the current charges for your own date with the people on the ground.

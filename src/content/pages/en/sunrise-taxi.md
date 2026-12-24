@@ -117,4 +117,4 @@ If anyone in your group walks slowly, ask the driver how close the vehicle can g
 
 ## How to read this page
 
-This is an independent, non-official, non-profit guide. It is not a transport operator, the district administration or the forest department, and it does not arrange or sell rides. Because no current official fare could be verified, this page is about how to agree a fair arrangement rather than how much to pay. Confirm everything for your own date with the people who will actually drive you.
+This is an independent, non-official guide. It is not a transport operator, the district administration or the forest department, and it does not arrange or sell rides. Because no current official fare could be verified, this page is about how to agree a fair arrangement rather than how much to pay. Confirm everything for your own date with the people who will actually drive you.

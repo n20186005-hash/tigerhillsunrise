@@ -120,4 +120,4 @@ If steps or distances are a problem, the drop point matters as much as the parki
 
 ## How to read this page
 
-This is an independent, non-official, non-profit guide. It is not the district administration, the forest department, the municipality or the operator, and it manages no parking. We have not verified a current parking charge or a guaranteed parking capacity, so we describe how the morning usually works and what to confirm, rather than promising a space. Check the arrangement for your own date with the people on the ground.
+This is an independent, non-official guide. It is not the district administration, the forest department, the municipality or the operator, and it manages no parking. We have not verified a current parking charge or a guaranteed parking capacity, so we describe how the morning usually works and what to confirm, rather than promising a space. Check the arrangement for your own date with the people on the ground.

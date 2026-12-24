@@ -148,4 +148,4 @@ Layers, a hat, gloves, water, a torch and shoes with grip. Carry your own medica
 
 ## About this guide
 
-This site is an **independent, non-official, non-profit** travel guide. It is not the district administration, the forest department or the viewpoint operator, and it does not sell tickets. Every page shows when the information was checked, separates official tourism descriptions from third-party listings, and marks what remains unverified — because a real guide tells you what it does not know.
+This site is an **independent, non-official** travel guide. It is not the district administration, the forest department or the viewpoint operator, and it does not sell tickets. Every page shows when the information was checked, separates official tourism descriptions from third-party listings, and marks what remains unverified — because a real guide tells you what it does not know.

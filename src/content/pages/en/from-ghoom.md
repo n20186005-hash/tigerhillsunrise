@@ -106,4 +106,4 @@ A neat version of the day runs: leave Ghoom before dawn, watch the sunrise at Ti
 
 ## How to read this page
 
-This is an independent, non-official, non-profit guide. It is not the district administration, the forest department, the railway or any operator, and it arranges nothing. Ghoom being the closest well-known settlement to the viewpoint is the one point that matters for planning; everything about vehicles, timings and charges should be confirmed for your own date with the people on the ground.
+This is an independent, non-official guide. It is not the district administration, the forest department, the railway or any operator, and it arranges nothing. Ghoom being the closest well-known settlement to the viewpoint is the one point that matters for planning; everything about vehicles, timings and charges should be confirmed for your own date with the people on the ground.
