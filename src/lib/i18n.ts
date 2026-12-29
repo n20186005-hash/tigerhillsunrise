@@ -130,7 +130,7 @@ export const UI: Record<Lang, UiStrings> = {
     privacy: 'Privacy',
     terms: 'Terms of use',
     credits: 'Photo credits',
-    cookieSettings: 'Cookie settings',
+    cookieSettings: 'Google Analytics settings',
     disclaimer:
       'Confirm current timings, fees, road rules and access for your own travel date. This site does not guarantee that the mountains will be visible or that entry will be granted.',
     mapTitle: 'Map of the Observatory on Senchal Road',
@@ -141,21 +141,21 @@ export const UI: Record<Lang, UiStrings> = {
     galleryNote:
       'Each file links to its original author, date and applicable Creative Commons licence. Display cropping may occur; the original file content is unmodified.',
     cookie: {
-      title: 'Analytics consent',
-      body: 'If you allow it, Google Analytics may load. Refusing does not block the main content. The Google map uses its own service separately from this choice.',
+      title: 'Google Analytics consent',
+      body: 'Allow Google Analytics to measure visits? You can refuse or withdraw and still read the guide. This choice does not control Cloudflare Web Analytics or Google Maps.',
       accept: 'Allow',
       reject: 'Refuse / withdraw',
       close: 'Close',
       status: {
         accepted: 'Consent saved. Google Analytics may load now. You can withdraw later from the same settings.',
-        deniedSaved: 'Refusal saved. Further Analytics on this page is off; data already sent cannot be recalled.',
-        deniedRemoved: 'The shared consent was removed. Further Analytics on this page is off; the choice may be asked again next time.',
-        deniedSession: 'Refusal could not be saved. Analytics is off on this page and in the current tab session; an earlier consent may still apply in another tab or a new session.',
-        deniedFailed: 'Refusal could not be saved. Analytics is off on this page; an earlier consent may still apply next time or in another tab.',
-        acceptFailed: 'Consent could not be saved. Analytics is off on this page; this attempt or an earlier consent may apply next time or in another tab.',
-        acceptFailedClean: 'Consent could not be saved. Analytics is off on this page and no shared consent remains. The choice may be asked again next time.',
-        acceptFailedSession: 'Consent could not be confirmed. Analytics is off on this page and in the current tab; this attempt or an earlier consent may apply in another tab or a new session.',
-        remoteDenied: 'Following the choice made in another tab, Analytics is off on this page.'
+        deniedSaved: 'Refusal saved. Google Analytics has stopped measuring visits on this page. Data already sent cannot be recalled.',
+        deniedRemoved: 'The shared consent was removed. Google Analytics has stopped measuring visits on this page. The choice may be asked again next time.',
+        deniedSession: 'Refusal could not be saved. Google Analytics is off on this page and in the current tab session; an earlier consent may still apply in another tab or a new session.',
+        deniedFailed: 'Refusal could not be saved. Google Analytics is off on this page; an earlier consent may still apply next time or in another tab.',
+        acceptFailed: 'Consent could not be saved. Google Analytics is off on this page; this attempt or an earlier consent may apply next time or in another tab.',
+        acceptFailedClean: 'Consent could not be saved. Google Analytics is off on this page and no shared consent remains. The choice may be asked again next time.',
+        acceptFailedSession: 'Consent could not be confirmed. Google Analytics is off on this page and in the current tab; this attempt or an earlier consent may apply in another tab or a new session.',
+        remoteDenied: 'Following the choice made in another tab, Google Analytics is off on this page.'
       },
       offline: 'Offline: this page is not cached. Reconnect and try again.'
     }
@@ -191,9 +191,9 @@ export const UI: Record<Lang, UiStrings> = {
     footerTagline: 'स्वतन्त्र · गैरआधिकारिक · पर्यटन शैक्षिक सूचना।',
     footerLinks: 'स्रोत',
     privacy: 'गोपनीयता',
-    terms: 'प्रयोगको सीमा',
+    terms: 'प्रयोगका सर्तहरू',
     credits: 'फोटो श्रेय',
-    cookieSettings: 'कुकी सेटिङ',
+    cookieSettings: 'Google Analytics सेटिङ',
     disclaimer:
       'समय, शुल्क, सडक र पहुँच व्यवस्थाको अन्तिम पुष्टि आफ्नो यात्रा मितिका लागि गर्नुहोस्। साइटले हिमाल देखिने वा प्रवेश पाइने ग्यारेन्टी गर्दैन।',
     mapTitle: 'सेन्चल रोडको Observatory नक्सा',
@@ -204,21 +204,21 @@ export const UI: Record<Lang, UiStrings> = {
     galleryNote:
       'प्रत्येक फाइलको मूल लेखक, मिति र लागू Creative Commons इजाजतपत्रसँग लिङ्क छ। प्रदर्शनमा क्रप हुन सक्छ; मूल फाइलको सामग्री परिवर्तन गरिएको छैन।',
     cookie: {
-      title: 'Analytics अनुमति',
-      body: 'अनुमति दिनुभयो भने Google Analytics लोड हुन सक्छ। अस्वीकारले मुख्य सामग्री रोक्दैन। नक्साको Google सेवा यस छनोटभन्दा अलग छ।',
+      title: 'Google Analytics को अनुमति',
+      body: 'भ्रमण गन्न Google Analytics लाई अनुमति दिनुहुन्छ? अस्वीकार गर्दा वा अनुमति फिर्ता लिँदा पनि गाइड पढ्न सकिन्छ। यो छनोटले Cloudflare Web Analytics वा Google Maps लाई नियन्त्रण गर्दैन।',
       accept: 'अनुमति दिनुहोस्',
       reject: 'अस्वीकार / फिर्ता',
       close: 'बन्द गर्नुहोस्',
       status: {
         accepted: 'अनुमति सुरक्षित भयो। Google Analytics अहिले लोड हुन सक्छ। पछि यही सेटिङबाट फिर्ता लिन सक्नुहुन्छ।',
-        deniedSaved: 'अस्वीकार सुरक्षित भयो। यस पृष्ठको थप Analytics बन्द छ; पहिले पठाइएको विवरण फिर्ता आउँदैन।',
-        deniedRemoved: 'साझा अनुमति हटाइएको पुष्टि भयो। यस पृष्ठको थप Analytics बन्द छ; फेरि खोल्दा छनोट सोधिन सक्छ। पहिले पठाइएको विवरण फिर्ता आउँदैन।',
-        deniedSession: 'अस्वीकार सुरक्षित भएन। यस पृष्ठ र चालु ट्याबको सत्रमा Analytics बन्द छ। अर्को ट्याब वा नयाँ सत्रमा पुरानो अनुमति लागू हुन सक्छ।',
-        deniedFailed: 'अस्वीकार सुरक्षित भएन। यस पृष्ठमा Analytics बन्द छ। फेरि खोल्दा वा अर्को ट्याबमा पुरानो अनुमति लागू हुन सक्छ।',
-        acceptFailed: 'अनुमति सुरक्षित भएको पुष्टि भएन। यस पृष्ठमा Analytics बन्द छ; यो प्रयास वा पहिलेको अनुमति अर्को पटक वा अर्को ट्याबमा लागू हुन सक्छ।',
-        acceptFailedClean: 'अनुमति सुरक्षित भएन। यस पृष्ठको Analytics बन्द छ र साझा अनुमति बाँकी नरहेको पुष्टि भयो। फेरि खोल्दा छनोट सोधिन सक्छ।',
-        acceptFailedSession: 'अनुमति सुरक्षित भएको पुष्टि भएन। यस पृष्ठ र चालु ट्याबमा Analytics बन्द छ; यो प्रयास वा पहिलेको अनुमति अर्को ट्याब वा नयाँ सत्रमा लागू हुन सक्छ।',
-        remoteDenied: 'अर्को ट्याबको छनोटअनुसार यस पृष्ठको Analytics बन्द छ।'
+        deniedSaved: 'अस्वीकार सुरक्षित भयो। यस पृष्ठमा Google Analytics बाट हुने मापन रोकिएको छ। पहिले पठाइएको विवरण फिर्ता आउँदैन।',
+        deniedRemoved: 'साझा अनुमति हटाइएको पुष्टि भयो। यस पृष्ठमा Google Analytics बाट हुने मापन रोकिएको छ। फेरि खोल्दा छनोट सोधिन सक्छ। पहिले पठाइएको विवरण फिर्ता आउँदैन।',
+        deniedSession: 'अस्वीकार सुरक्षित भएन। यस पृष्ठ र चालु ट्याबको सत्रमा Google Analytics बन्द छ। अर्को ट्याब वा नयाँ सत्रमा पुरानो अनुमति लागू हुन सक्छ।',
+        deniedFailed: 'अस्वीकार सुरक्षित भएन। यस पृष्ठमा Google Analytics बन्द छ। फेरि खोल्दा वा अर्को ट्याबमा पुरानो अनुमति लागू हुन सक्छ।',
+        acceptFailed: 'अनुमति सुरक्षित भएको पुष्टि भएन। यस पृष्ठमा Google Analytics बन्द छ; यो प्रयास वा पहिलेको अनुमति अर्को पटक वा अर्को ट्याबमा लागू हुन सक्छ।',
+        acceptFailedClean: 'अनुमति सुरक्षित भएन। यस पृष्ठको Google Analytics बन्द छ र साझा अनुमति बाँकी नरहेको पुष्टि भयो। फेरि खोल्दा छनोट सोधिन सक्छ।',
+        acceptFailedSession: 'अनुमति सुरक्षित भएको पुष्टि भएन। यस पृष्ठ र चालु ट्याबमा Google Analytics बन्द छ; यो प्रयास वा पहिलेको अनुमति अर्को ट्याब वा नयाँ सत्रमा लागू हुन सक्छ।',
+        remoteDenied: 'अर्को ट्याबको छनोटअनुसार यस पृष्ठको Google Analytics बन्द छ।'
       },
       offline: 'अफलाइन: यो पृष्ठ सुरक्षित छैन। इन्टरनेट जोडिएपछि फेरि प्रयास गर्नुहोस्।'
     }
@@ -256,7 +256,7 @@ export const UI: Record<Lang, UiStrings> = {
     privacy: 'গোপনীয়তা',
     terms: 'ব্যবহারের শর্ত',
     credits: 'ছবির কৃতিত্ব',
-    cookieSettings: 'কুকি সেটিং',
+    cookieSettings: 'Google Analytics সেটিংস',
     disclaimer:
       'সময়, ফি, সড়ক ও প্রবেশের নিয়ম আপনার ভ্রমণের তারিখ অনুযায়ী যাচাই করুন। এই সাইট পাহাড় দৃশ্যমান হওয়া বা প্রবেশ পাওয়ার নিশ্চয়তা দেয় না।',
     mapTitle: 'সেনচাল রোডের অবজারভেটরি মানচিত্র',
@@ -267,21 +267,21 @@ export const UI: Record<Lang, UiStrings> = {
     galleryNote:
       'প্রতিটি ফাইল তার মূল লেখক, তারিখ ও প্রযোজ্য Creative Commons লাইসেন্সে সংযুক্ত। প্রদর্শনে ক্রপ হতে পারে; মূল ফাইলের বিষয়বস্তু অপরিবর্তিত।',
     cookie: {
-      title: 'Analytics সম্মতি',
-      body: 'অনুমতি দিলে Google Analytics লোড হতে পারে। প্রত্যাখ্যান মূল বিষয়বস্তু আটকায় না। মানচিত্রের Google পরিষেবা এই পছন্দ থেকে আলাদা।',
+      title: 'Google Analytics-এর সম্মতি',
+      body: 'ভিজিট গোনার জন্য Google Analytics চালু করতে চান? প্রত্যাখ্যান বা সম্মতি প্রত্যাহার করলেও গাইড পড়তে পারবেন। এই পছন্দ Cloudflare Web Analytics বা Google Maps নিয়ন্ত্রণ করে না।',
       accept: 'অনুমতি দিন',
       reject: 'প্রত্যাখ্যান / প্রত্যাহার',
       close: 'বন্ধ করুন',
       status: {
         accepted: 'সম্মতি সংরক্ষিত। Google Analytics এখন লোড হতে পারে। পরে একই সেটিং থেকে প্রত্যাহার করা যাবে।',
-        deniedSaved: 'প্রত্যাখ্যান সংরক্ষিত। এই পাতায় আরও Analytics বন্ধ; আগে পাঠানো তথ্য ফেরানো যায় না।',
-        deniedRemoved: 'শেয়ার করা সম্মতি সরানো হয়েছে। এই পাতায় আরও Analytics বন্ধ; পরের বার আবার জিজ্ঞাসা করা হতে পারে।',
-        deniedSession: 'প্রত্যাখ্যান সংরক্ষণ করা যায়নি। এই পাতা ও চলতি ট্যাব সেশনে Analytics বন্ধ; অন্য ট্যাব বা নতুন সেশনে আগের সম্মতি কার্যকর হতে পারে।',
-        deniedFailed: 'প্রত্যাখ্যান সংরক্ষণ করা যায়নি। এই পাতায় Analytics বন্ধ; পরের বার বা অন্য ট্যাবে আগের সম্মতি কার্যকর হতে পারে।',
-        acceptFailed: 'সম্মতি সংরক্ষিত হয়নি। এই পাতায় Analytics বন্ধ; এই চেষ্টা বা আগের সম্মতি পরের বার বা অন্য ট্যাবে কার্যকর হতে পারে।',
-        acceptFailedClean: 'সম্মতি সংরক্ষিত হয়নি। এই পাতায় Analytics বন্ধ এবং কোনো শেয়ার করা সম্মতি নেই। পরের বার আবার জিজ্ঞাসা করা হতে পারে।',
-        acceptFailedSession: 'সম্মতি নিশ্চিত হয়নি। এই পাতা ও চলতি ট্যাবে Analytics বন্ধ; এই চেষ্টা বা আগের সম্মতি অন্য ট্যাব বা নতুন সেশনে কার্যকর হতে পারে।',
-        remoteDenied: 'অন্য ট্যাবের পছন্দ অনুযায়ী এই পাতায় Analytics বন্ধ।'
+        deniedSaved: 'প্রত্যাখ্যান সংরক্ষিত। এই পাতায় Google Analytics দিয়ে পরিমাপ বন্ধ হয়েছে। আগে পাঠানো তথ্য ফেরানো যায় না।',
+        deniedRemoved: 'শেয়ার করা সম্মতি সরানো হয়েছে। এই পাতায় Google Analytics দিয়ে পরিমাপ বন্ধ হয়েছে। পরের বার আবার জিজ্ঞাসা করা হতে পারে।',
+        deniedSession: 'প্রত্যাখ্যান সংরক্ষণ করা যায়নি। এই পাতা ও চলতি ট্যাব সেশনে Google Analytics বন্ধ; অন্য ট্যাব বা নতুন সেশনে আগের সম্মতি কার্যকর হতে পারে।',
+        deniedFailed: 'প্রত্যাখ্যান সংরক্ষণ করা যায়নি। এই পাতায় Google Analytics বন্ধ; পরের বার বা অন্য ট্যাবে আগের সম্মতি কার্যকর হতে পারে।',
+        acceptFailed: 'সম্মতি সংরক্ষিত হয়নি। এই পাতায় Google Analytics বন্ধ; এই চেষ্টা বা আগের সম্মতি পরের বার বা অন্য ট্যাবে কার্যকর হতে পারে।',
+        acceptFailedClean: 'সম্মতি সংরক্ষিত হয়নি। এই পাতায় Google Analytics বন্ধ এবং কোনো শেয়ার করা সম্মতি নেই। পরের বার আবার জিজ্ঞাসা করা হতে পারে।',
+        acceptFailedSession: 'সম্মতি নিশ্চিত হয়নি। এই পাতা ও চলতি ট্যাবে Google Analytics বন্ধ; এই চেষ্টা বা আগের সম্মতি অন্য ট্যাব বা নতুন সেশনে কার্যকর হতে পারে।',
+        remoteDenied: 'অন্য ট্যাবের পছন্দ অনুযায়ী এই পাতায় Google Analytics বন্ধ।'
       },
       offline: 'অফলাইন: এই পাতা সংরক্ষিত নেই। ইন্টারনেট যুক্ত করে আবার চেষ্টা করুন।'
     }
@@ -319,7 +319,7 @@ export const UI: Record<Lang, UiStrings> = {
     privacy: 'رازداری',
     terms: 'شرائطِ استعمال',
     credits: 'تصاویر کی حوالہ جات',
-    cookieSettings: 'کوکی ترتیبات',
+    cookieSettings: 'Google Analytics کی ترتیبات',
     disclaimer:
       'اوقات، فیس، سڑک اور رسائی کے قواعد اپنی سفری تاریخ کے لیے تصدیق کریں۔ یہ سائٹ پہاڑوں کے نظر آنے یا داخلے کی ضمانت نہیں دیتی۔',
     mapTitle: 'سینچل روڈ پر آبزرویٹری کا نقشہ',
@@ -330,21 +330,21 @@ export const UI: Record<Lang, UiStrings> = {
     galleryNote:
       'ہر فائل اپنے اصل مصنف، تاریخ اور قابلِ اطلاق Creative Commons لائسنس سے منسلک ہے۔ نمائش میں کٹوتی ہو سکتی ہے؛ اصل فائل کا مواد تبدیل نہیں کیا گیا۔',
     cookie: {
-      title: 'Analytics کی اجازت',
-      body: 'اجازت دینے پر Google Analytics لوڈ ہو سکتا ہے۔ انکار مرکزی مواد کو نہیں روکتا۔ نقشے کی Google سروس اس انتخاب سے الگ ہے۔',
+      title: 'Google Analytics کی اجازت',
+      body: 'کیا آپ دوروں کی گنتی کے لیے Google Analytics کی اجازت دیتے ہیں؟ انکار یا اجازت واپس لینے کے بعد بھی آپ گائیڈ پڑھ سکتے ہیں۔ یہ انتخاب Cloudflare Web Analytics یا Google Maps کو کنٹرول نہیں کرتا۔',
       accept: 'اجازت دیں',
       reject: 'انکار / واپسی',
       close: 'بند کریں',
       status: {
         accepted: 'اجازت محفوظ ہوگئی۔ Google Analytics اب لوڈ ہو سکتا ہے۔ بعد میں اسی ترتیب سے واپس لے سکتے ہیں۔',
-        deniedSaved: 'انکار محفوظ ہوگیا۔ اس صفحے پر مزید Analytics بند ہے؛ پہلے بھیجا گیا ڈیٹا واپس نہیں آ سکتا۔',
-        deniedRemoved: 'مشترکہ اجازت ہٹا دی گئی۔ اس صفحے پر مزید Analytics بند ہے؛ اگلی بار دوبارہ پوچھا جا سکتا ہے۔',
-        deniedSession: 'انکار محفوظ نہیں ہو سکا۔ اس صفحے اور موجودہ ٹیب کے سیشن میں Analytics بند ہے؛ کسی دوسرے ٹیب یا نئے سیشن میں پرانی اجازت لاگو ہو سکتی ہے۔',
-        deniedFailed: 'انکار محفوظ نہیں ہو سکا۔ اس صفحے پر Analytics بند ہے؛ اگلی بار یا کسی دوسرے ٹیب میں پرانی اجازت لاگو ہو سکتی ہے۔',
-        acceptFailed: 'اجازت محفوظ نہیں ہو سکی۔ اس صفحے پر Analytics بند ہے؛ یہ کوشش یا پرانی اجازت اگلی بار یا کسی دوسرے ٹیب میں لاگو ہو سکتی ہے۔',
-        acceptFailedClean: 'اجازت محفوظ نہیں ہو سکی۔ اس صفحے پر Analytics بند ہے اور کوئی مشترکہ اجازت باقی نہیں۔ اگلی بار دوبارہ پوچھا جا سکتا ہے۔',
-        acceptFailedSession: 'اجازت کی تصدیق نہیں ہو سکی۔ اس صفحے اور موجودہ ٹیب میں Analytics بند ہے؛ یہ کوشش یا پرانی اجازت کسی دوسرے ٹیب یا نئے سیشن میں لاگو ہو سکتی ہے۔',
-        remoteDenied: 'کسی دوسرے ٹیب کے انتخاب کے مطابق اس صفحے پر Analytics بند ہے۔'
+        deniedSaved: 'انکار محفوظ ہوگیا۔ اس صفحے پر Google Analytics کے ذریعے پیمائش رک گئی ہے۔ پہلے بھیجا گیا ڈیٹا واپس نہیں آ سکتا۔',
+        deniedRemoved: 'مشترکہ اجازت ہٹا دی گئی۔ اس صفحے پر Google Analytics کے ذریعے پیمائش رک گئی ہے۔ اگلی بار دوبارہ پوچھا جا سکتا ہے۔',
+        deniedSession: 'انکار محفوظ نہیں ہو سکا۔ اس صفحے اور موجودہ ٹیب کے سیشن میں Google Analytics بند ہے؛ کسی دوسرے ٹیب یا نئے سیشن میں پرانی اجازت لاگو ہو سکتی ہے۔',
+        deniedFailed: 'انکار محفوظ نہیں ہو سکا۔ اس صفحے پر Google Analytics بند ہے؛ اگلی بار یا کسی دوسرے ٹیب میں پرانی اجازت لاگو ہو سکتی ہے۔',
+        acceptFailed: 'اجازت محفوظ نہیں ہو سکی۔ اس صفحے پر Google Analytics بند ہے؛ یہ کوشش یا پرانی اجازت اگلی بار یا کسی دوسرے ٹیب میں لاگو ہو سکتی ہے۔',
+        acceptFailedClean: 'اجازت محفوظ نہیں ہو سکی۔ اس صفحے پر Google Analytics بند ہے اور کوئی مشترکہ اجازت باقی نہیں۔ اگلی بار دوبارہ پوچھا جا سکتا ہے۔',
+        acceptFailedSession: 'اجازت کی تصدیق نہیں ہو سکی۔ اس صفحے اور موجودہ ٹیب میں Google Analytics بند ہے؛ یہ کوشش یا پرانی اجازت کسی دوسرے ٹیب یا نئے سیشن میں لاگو ہو سکتی ہے۔',
+        remoteDenied: 'کسی دوسرے ٹیب کے انتخاب کے مطابق اس صفحے پر Google Analytics بند ہے۔'
       },
       offline: 'آف لائن: یہ صفحہ محفوظ نہیں۔ انٹرنیٹ جڑنے پر دوبارہ کوشش کریں۔'
     }
