@@ -1,5 +1,6 @@
 ---
 import '../styles/global.css';
+import { notices } from '../lib/notices';
 import { getCollection } from 'astro:content';
 import {
   LANGS,
@@ -30,6 +31,7 @@ const { entry } = Astro.props;
 const d = entry.data;
 const lang = d.lang as Lang;
 const t = ui(lang);
+const notice = notices[lang];
 const isHome = d.slug === 'home';
 const homeHref = pathFor(lang, 'home');
 
@@ -355,6 +357,27 @@ const nav = navItems(lang);
           </ul>
         </div>
       </section>
+    )}
+
+    {isHome && (
+      <div class="site-shell legal-copy prose" style="padding-block: 2rem 4rem; overflow-wrap: anywhere">
+        <section id="privacy" aria-labelledby="privacy-title" tabindex="-1" style="scroll-margin-top: clamp(17rem, 42vh, 21rem)">
+          <h2 id="privacy-title">{t.privacy}</h2>
+          <p>{notice.google}</p>
+          <p>{notice.rum}</p>
+          <ul>
+            <li><a style="display: inline-flex; align-items: center; min-height: 48px" href="https://developers.cloudflare.com/web-analytics/data-metrics/data-origin-and-collection/">{notice.collection}</a></li>
+            <li><a style="display: inline-flex; align-items: center; min-height: 48px" href="https://developers.cloudflare.com/web-analytics/get-started/">{notice.regions}</a></li>
+          </ul>
+          <p>{notice.maps}</p>
+        </section>
+        <section id="terms" aria-labelledby="terms-title" tabindex="-1" style="scroll-margin-top: clamp(17rem, 42vh, 21rem)">
+          <h2 id="terms-title">{t.terms}</h2>
+          <p>{notice.guide}</p>
+          <p>{notice.use}</p>
+          <a style="display: inline-flex; align-items: center; min-height: 48px" href="/CREDITS.txt">{t.credits}</a>
+        </section>
+      </div>
     )}
 
     <section class="sources" id="sources">
