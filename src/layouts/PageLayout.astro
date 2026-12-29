@@ -190,6 +190,12 @@ const nav = navItems(lang);
     document.documentElement.setAttribute('data-ths-lang', thsLang);
   </script>
   <script is:inline src="/analytics.js" defer></script>
+  {d.slug === 'darjeeling-travel-map' && (
+    <>
+      <link is:inline rel="stylesheet" href="/darjeeling-map.css" />
+      <script is:inline src="/darjeeling-map.js" defer></script>
+    </>
+  )}
 </head>
 <body>
   <a class="skip-link" href="#main">{t.skip}</a>

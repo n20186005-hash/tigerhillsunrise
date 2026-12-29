@@ -1,0 +1,36 @@
+/* Loaded only by the Darjeeling map guides. */
+.prose img[src*="darjeeling-travel-map-"] {
+  display: block;
+  max-width: 540px;
+  margin-inline: auto;
+}
+body :is(button, summary, a) {
+  min-block-size: 48px;
+  min-inline-size: 48px;
+  max-inline-size: 100%;
+  overflow-wrap: anywhere;
+  scroll-margin-block: 10px;
+}
+body a:not(.btn, .related-list a) {
+  display: inline-flex;
+  align-items: center;
+  vertical-align: middle;
+}
+body summary { align-items: center; }
+body .lang-switch { flex-wrap: wrap; max-width: 100%; }
+body .lang-switch a { justify-content: center; font-size: 14px; }
+body .breadcrumb-trail, body .cookie-panel p { font-size: 14px; }
+body .cookie-actions button { font-size: 16px; }
+body .cookie-panel { overscroll-behavior: contain; }
+body .cookie-panel :focus-visible { outline-color: #825011; }
+body .cookie-panel [data-close-settings] { background: transparent; color: inherit; }
+@media (max-width: 900px) { body .site-header { position: static; } }
+@media (min-width: 901px) { body :is(button, summary, a) { scroll-margin-top: 150px; } }
+[dir="rtl"] .page-hero h1.hero-title,
+[dir="rtl"] .prose :is(h2, h3) { line-height: 1.8; letter-spacing: normal; }
+@media (max-width: 600px) {
+  body .cookie-actions button, body .hero-actions .btn {
+    width: 100%;
+    justify-content: center;
+  }
+}
